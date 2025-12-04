@@ -1,0 +1,1137 @@
+{
+  "total_segments_analyzed": 158,
+  "recommended_count": 12,
+  "selection_criteria": {
+    "quality_metrics": [
+      "SNR",
+      "spectral_quality",
+      "energy_variation",
+      "pitch_variation"
+    ],
+    "diversity_metrics": [
+      "pitch_range_diversity",
+      "energy_level_diversity"
+    ],
+    "duration_preference": "10-30 seconds"
+  },
+  "recommended_segments": [
+    {
+      "rank": 1,
+      "filename": "segment_0034.wav",
+      "segment_index": 34,
+      "duration_sec": 14.807,
+      "quality_score": 96.24,
+      "key_features": {
+        "mean_pitch_hz": 585.94,
+        "pitch_variation": 736.72,
+        "energy_level": 0.0431,
+        "energy_variation": 0.0437,
+        "snr_db": 28.09
+      }
+    },
+    {
+      "rank": 2,
+      "filename": "segment_0046.wav",
+      "segment_index": 46,
+      "duration_sec": 15.565,
+      "quality_score": 95.7,
+      "key_features": {
+        "mean_pitch_hz": 576.09,
+        "pitch_variation": 819.82,
+        "energy_level": 0.0279,
+        "energy_variation": 0.0334,
+        "snr_db": 28.91
+      }
+    },
+    {
+      "rank": 3,
+      "filename": "segment_0142.wav",
+      "segment_index": 142,
+      "duration_sec": 13.421,
+      "quality_score": 96.02,
+      "key_features": {
+        "mean_pitch_hz": 813.45,
+        "pitch_variation": 832.0,
+        "energy_level": 0.0466,
+        "energy_variation": 0.0469,
+        "snr_db": 28.54
+      }
+    },
+    {
+      "rank": 4,
+      "filename": "segment_0013.wav",
+      "segment_index": 13,
+      "duration_sec": 15.331,
+      "quality_score": 95.99,
+      "key_features": {
+        "mean_pitch_hz": 592.56,
+        "pitch_variation": 793.84,
+        "energy_level": 0.0407,
+        "energy_variation": 0.0382,
+        "snr_db": 27.52
+      }
+    },
+    {
+      "rank": 5,
+      "filename": "segment_0011.wav",
+      "segment_index": 11,
+      "duration_sec": 17.106,
+      "quality_score": 95.38,
+      "key_features": {
+        "mean_pitch_hz": 634.65,
+        "pitch_variation": 778.55,
+        "energy_level": 0.0432,
+        "energy_variation": 0.038,
+        "snr_db": 25.9
+      }
+    },
+    {
+      "rank": 6,
+      "filename": "segment_0035.wav",
+      "segment_index": 35,
+      "duration_sec": 13.51,
+      "quality_score": 94.92,
+      "key_features": {
+        "mean_pitch_hz": 490.06,
+        "pitch_variation": 654.88,
+        "energy_level": 0.0304,
+        "energy_variation": 0.0346,
+        "snr_db": 28.34
+      }
+    },
+    {
+      "rank": 7,
+      "filename": "segment_0121.wav",
+      "segment_index": 121,
+      "duration_sec": 9.389,
+      "quality_score": 91.06,
+      "key_features": {
+        "mean_pitch_hz": 724.77,
+        "pitch_variation": 634.15,
+        "energy_level": 0.058,
+        "energy_variation": 0.0737,
+        "snr_db": 24.7
+      }
+    },
+    {
+      "rank": 8,
+      "filename": "segment_0032.wav",
+      "segment_index": 32,
+      "duration_sec": 5.669,
+      "quality_score": 92.68,
+      "key_features": {
+        "mean_pitch_hz": 592.44,
+        "pitch_variation": 834.14,
+        "energy_level": 0.0348,
+        "energy_variation": 0.0387,
+        "snr_db": 28.38
+      }
+    },
+    {
+      "rank": 9,
+      "filename": "segment_0004.wav",
+      "segment_index": 4,
+      "duration_sec": 8.825,
+      "quality_score": 92.67,
+      "key_features": {
+        "mean_pitch_hz": 623.05,
+        "pitch_variation": 810.8,
+        "energy_level": 0.0434,
+        "energy_variation": 0.0398,
+        "snr_db": 28.04
+      }
+    },
+    {
+      "rank": 10,
+      "filename": "segment_0005.wav",
+      "segment_index": 5,
+      "duration_sec": 18.36,
+      "quality_score": 92.38,
+      "key_features": {
+        "mean_pitch_hz": 629.12,
+        "pitch_variation": 734.17,
+        "energy_level": 0.0426,
+        "energy_variation": 0.0393,
+        "snr_db": 21.68
+      }
+    },
+    {
+      "rank": 11,
+      "filename": "segment_0045.wav",
+      "segment_index": 45,
+      "duration_sec": 20.57,
+      "quality_score": 92.34,
+      "key_features": {
+        "mean_pitch_hz": 498.88,
+        "pitch_variation": 657.2,
+        "energy_level": 0.0238,
+        "energy_variation": 0.0318,
+        "snr_db": 27.91
+      }
+    },
+    {
+      "rank": 12,
+      "filename": "segment_0091.wav",
+      "segment_index": 91,
+      "duration_sec": 21.881,
+      "quality_score": 91.91,
+      "key_features": {
+        "mean_pitch_hz": 522.03,
+        "pitch_variation": 630.26,
+        "energy_level": 0.0218,
+        "energy_variation": 0.0192,
+        "snr_db": 22.81
+      }
+    }
+  ],
+  "all_segments_ranked": [
+    {
+      "rank": 1,
+      "filename": "segment_0034.wav",
+      "quality_score": 96.24,
+      "duration": 14.81
+    },
+    {
+      "rank": 2,
+      "filename": "segment_0142.wav",
+      "quality_score": 96.02,
+      "duration": 13.42
+    },
+    {
+      "rank": 3,
+      "filename": "segment_0013.wav",
+      "quality_score": 95.99,
+      "duration": 15.33
+    },
+    {
+      "rank": 4,
+      "filename": "segment_0046.wav",
+      "quality_score": 95.7,
+      "duration": 15.56
+    },
+    {
+      "rank": 5,
+      "filename": "segment_0011.wav",
+      "quality_score": 95.38,
+      "duration": 17.11
+    },
+    {
+      "rank": 6,
+      "filename": "segment_0035.wav",
+      "quality_score": 94.92,
+      "duration": 13.51
+    },
+    {
+      "rank": 7,
+      "filename": "segment_0032.wav",
+      "quality_score": 92.68,
+      "duration": 5.67
+    },
+    {
+      "rank": 8,
+      "filename": "segment_0004.wav",
+      "quality_score": 92.67,
+      "duration": 8.82
+    },
+    {
+      "rank": 9,
+      "filename": "segment_0005.wav",
+      "quality_score": 92.38,
+      "duration": 18.36
+    },
+    {
+      "rank": 10,
+      "filename": "segment_0045.wav",
+      "quality_score": 92.34,
+      "duration": 20.57
+    },
+    {
+      "rank": 11,
+      "filename": "segment_0091.wav",
+      "quality_score": 91.91,
+      "duration": 21.88
+    },
+    {
+      "rank": 12,
+      "filename": "segment_0049.wav",
+      "quality_score": 91.82,
+      "duration": 12.68
+    },
+    {
+      "rank": 13,
+      "filename": "segment_0065.wav",
+      "quality_score": 91.63,
+      "duration": 13.0
+    },
+    {
+      "rank": 14,
+      "filename": "segment_0015.wav",
+      "quality_score": 91.59,
+      "duration": 13.64
+    },
+    {
+      "rank": 15,
+      "filename": "segment_0156.wav",
+      "quality_score": 91.56,
+      "duration": 7.28
+    },
+    {
+      "rank": 16,
+      "filename": "segment_0023.wav",
+      "quality_score": 91.35,
+      "duration": 16.67
+    },
+    {
+      "rank": 17,
+      "filename": "segment_0121.wav",
+      "quality_score": 91.06,
+      "duration": 9.39
+    },
+    {
+      "rank": 18,
+      "filename": "segment_0090.wav",
+      "quality_score": 90.99,
+      "duration": 8.33
+    },
+    {
+      "rank": 19,
+      "filename": "segment_0119.wav",
+      "quality_score": 90.89,
+      "duration": 22.81
+    },
+    {
+      "rank": 20,
+      "filename": "segment_0059.wav",
+      "quality_score": 90.87,
+      "duration": 14.85
+    },
+    {
+      "rank": 21,
+      "filename": "segment_0056.wav",
+      "quality_score": 90.75,
+      "duration": 9.02
+    },
+    {
+      "rank": 22,
+      "filename": "segment_0094.wav",
+      "quality_score": 90.51,
+      "duration": 9.04
+    },
+    {
+      "rank": 23,
+      "filename": "segment_0069.wav",
+      "quality_score": 90.34,
+      "duration": 21.62
+    },
+    {
+      "rank": 24,
+      "filename": "segment_0099.wav",
+      "quality_score": 90.16,
+      "duration": 13.16
+    },
+    {
+      "rank": 25,
+      "filename": "segment_0006.wav",
+      "quality_score": 90.13,
+      "duration": 14.31
+    },
+    {
+      "rank": 26,
+      "filename": "segment_0111.wav",
+      "quality_score": 90.03,
+      "duration": 5.44
+    },
+    {
+      "rank": 27,
+      "filename": "segment_0064.wav",
+      "quality_score": 90.0,
+      "duration": 6.91
+    },
+    {
+      "rank": 28,
+      "filename": "segment_0066.wav",
+      "quality_score": 89.96,
+      "duration": 8.03
+    },
+    {
+      "rank": 29,
+      "filename": "segment_0092.wav",
+      "quality_score": 89.45,
+      "duration": 10.59
+    },
+    {
+      "rank": 30,
+      "filename": "segment_0067.wav",
+      "quality_score": 89.21,
+      "duration": 3.04
+    },
+    {
+      "rank": 31,
+      "filename": "segment_0021.wav",
+      "quality_score": 88.92,
+      "duration": 12.06
+    },
+    {
+      "rank": 32,
+      "filename": "segment_0151.wav",
+      "quality_score": 88.81,
+      "duration": 6.19
+    },
+    {
+      "rank": 33,
+      "filename": "segment_0041.wav",
+      "quality_score": 88.78,
+      "duration": 5.94
+    },
+    {
+      "rank": 34,
+      "filename": "segment_0001.wav",
+      "quality_score": 88.73,
+      "duration": 10.23
+    },
+    {
+      "rank": 35,
+      "filename": "segment_0096.wav",
+      "quality_score": 88.65,
+      "duration": 5.55
+    },
+    {
+      "rank": 36,
+      "filename": "segment_0112.wav",
+      "quality_score": 88.4,
+      "duration": 0.7
+    },
+    {
+      "rank": 37,
+      "filename": "segment_0134.wav",
+      "quality_score": 88.06,
+      "duration": 0.75
+    },
+    {
+      "rank": 38,
+      "filename": "segment_0058.wav",
+      "quality_score": 87.9,
+      "duration": 7.47
+    },
+    {
+      "rank": 39,
+      "filename": "segment_0019.wav",
+      "quality_score": 87.82,
+      "duration": 7.37
+    },
+    {
+      "rank": 40,
+      "filename": "segment_0076.wav",
+      "quality_score": 87.59,
+      "duration": 8.8
+    },
+    {
+      "rank": 41,
+      "filename": "segment_0133.wav",
+      "quality_score": 87.55,
+      "duration": 0.69
+    },
+    {
+      "rank": 42,
+      "filename": "segment_0051.wav",
+      "quality_score": 87.52,
+      "duration": 0.75
+    },
+    {
+      "rank": 43,
+      "filename": "segment_0109.wav",
+      "quality_score": 87.31,
+      "duration": 3.85
+    },
+    {
+      "rank": 44,
+      "filename": "segment_0057.wav",
+      "quality_score": 87.29,
+      "duration": 10.35
+    },
+    {
+      "rank": 45,
+      "filename": "segment_0047.wav",
+      "quality_score": 87.28,
+      "duration": 7.78
+    },
+    {
+      "rank": 46,
+      "filename": "segment_0089.wav",
+      "quality_score": 87.25,
+      "duration": 15.75
+    },
+    {
+      "rank": 47,
+      "filename": "segment_0062.wav",
+      "quality_score": 86.97,
+      "duration": 8.8
+    },
+    {
+      "rank": 48,
+      "filename": "segment_0141.wav",
+      "quality_score": 86.72,
+      "duration": 0.97
+    },
+    {
+      "rank": 49,
+      "filename": "segment_0003.wav",
+      "quality_score": 86.64,
+      "duration": 8.32
+    },
+    {
+      "rank": 50,
+      "filename": "segment_0028.wav",
+      "quality_score": 86.3,
+      "duration": 8.4
+    },
+    {
+      "rank": 51,
+      "filename": "segment_0016.wav",
+      "quality_score": 86.28,
+      "duration": 12.04
+    },
+    {
+      "rank": 52,
+      "filename": "segment_0074.wav",
+      "quality_score": 86.25,
+      "duration": 1.54
+    },
+    {
+      "rank": 53,
+      "filename": "segment_0126.wav",
+      "quality_score": 86.24,
+      "duration": 4.26
+    },
+    {
+      "rank": 54,
+      "filename": "segment_0018.wav",
+      "quality_score": 86.08,
+      "duration": 6.54
+    },
+    {
+      "rank": 55,
+      "filename": "segment_0002.wav",
+      "quality_score": 86.04,
+      "duration": 6.78
+    },
+    {
+      "rank": 56,
+      "filename": "segment_0007.wav",
+      "quality_score": 86.01,
+      "duration": 9.52
+    },
+    {
+      "rank": 57,
+      "filename": "segment_0138.wav",
+      "quality_score": 85.91,
+      "duration": 0.83
+    },
+    {
+      "rank": 58,
+      "filename": "segment_0152.wav",
+      "quality_score": 85.86,
+      "duration": 9.04
+    },
+    {
+      "rank": 59,
+      "filename": "segment_0060.wav",
+      "quality_score": 85.76,
+      "duration": 9.38
+    },
+    {
+      "rank": 60,
+      "filename": "segment_0088.wav",
+      "quality_score": 85.76,
+      "duration": 5.51
+    },
+    {
+      "rank": 61,
+      "filename": "segment_0110.wav",
+      "quality_score": 85.63,
+      "duration": 6.86
+    },
+    {
+      "rank": 62,
+      "filename": "segment_0113.wav",
+      "quality_score": 85.43,
+      "duration": 0.6
+    },
+    {
+      "rank": 63,
+      "filename": "segment_0044.wav",
+      "quality_score": 85.36,
+      "duration": 7.04
+    },
+    {
+      "rank": 64,
+      "filename": "segment_0087.wav",
+      "quality_score": 85.35,
+      "duration": 1.59
+    },
+    {
+      "rank": 65,
+      "filename": "segment_0149.wav",
+      "quality_score": 85.15,
+      "duration": 23.28
+    },
+    {
+      "rank": 66,
+      "filename": "segment_0129.wav",
+      "quality_score": 84.9,
+      "duration": 3.75
+    },
+    {
+      "rank": 67,
+      "filename": "segment_0107.wav",
+      "quality_score": 84.71,
+      "duration": 24.92
+    },
+    {
+      "rank": 68,
+      "filename": "segment_0025.wav",
+      "quality_score": 84.53,
+      "duration": 5.77
+    },
+    {
+      "rank": 69,
+      "filename": "segment_0131.wav",
+      "quality_score": 84.41,
+      "duration": 4.54
+    },
+    {
+      "rank": 70,
+      "filename": "segment_0075.wav",
+      "quality_score": 84.4,
+      "duration": 5.7
+    },
+    {
+      "rank": 71,
+      "filename": "segment_0042.wav",
+      "quality_score": 84.27,
+      "duration": 3.0
+    },
+    {
+      "rank": 72,
+      "filename": "segment_0117.wav",
+      "quality_score": 84.19,
+      "duration": 19.83
+    },
+    {
+      "rank": 73,
+      "filename": "segment_0132.wav",
+      "quality_score": 84.16,
+      "duration": 30.79
+    },
+    {
+      "rank": 74,
+      "filename": "segment_0030.wav",
+      "quality_score": 84.03,
+      "duration": 49.5
+    },
+    {
+      "rank": 75,
+      "filename": "segment_0124.wav",
+      "quality_score": 83.93,
+      "duration": 1.29
+    },
+    {
+      "rank": 76,
+      "filename": "segment_0078.wav",
+      "quality_score": 83.84,
+      "duration": 11.76
+    },
+    {
+      "rank": 77,
+      "filename": "segment_0033.wav",
+      "quality_score": 83.8,
+      "duration": 5.94
+    },
+    {
+      "rank": 78,
+      "filename": "segment_0071.wav",
+      "quality_score": 83.71,
+      "duration": 6.63
+    },
+    {
+      "rank": 79,
+      "filename": "segment_0072.wav",
+      "quality_score": 83.6,
+      "duration": 8.02
+    },
+    {
+      "rank": 80,
+      "filename": "segment_0017.wav",
+      "quality_score": 83.4,
+      "duration": 7.09
+    },
+    {
+      "rank": 81,
+      "filename": "segment_0077.wav",
+      "quality_score": 83.27,
+      "duration": 6.51
+    },
+    {
+      "rank": 82,
+      "filename": "segment_0008.wav",
+      "quality_score": 83.27,
+      "duration": 6.44
+    },
+    {
+      "rank": 83,
+      "filename": "segment_0036.wav",
+      "quality_score": 83.22,
+      "duration": 5.0
+    },
+    {
+      "rank": 84,
+      "filename": "segment_0123.wav",
+      "quality_score": 83.13,
+      "duration": 1.74
+    },
+    {
+      "rank": 85,
+      "filename": "segment_0031.wav",
+      "quality_score": 82.56,
+      "duration": 5.61
+    },
+    {
+      "rank": 86,
+      "filename": "segment_0101.wav",
+      "quality_score": 82.56,
+      "duration": 23.71
+    },
+    {
+      "rank": 87,
+      "filename": "segment_0143.wav",
+      "quality_score": 82.51,
+      "duration": 19.51
+    },
+    {
+      "rank": 88,
+      "filename": "segment_0009.wav",
+      "quality_score": 82.49,
+      "duration": 8.0
+    },
+    {
+      "rank": 89,
+      "filename": "segment_0010.wav",
+      "quality_score": 82.46,
+      "duration": 7.62
+    },
+    {
+      "rank": 90,
+      "filename": "segment_0054.wav",
+      "quality_score": 82.44,
+      "duration": 11.68
+    },
+    {
+      "rank": 91,
+      "filename": "segment_0026.wav",
+      "quality_score": 82.31,
+      "duration": 9.27
+    },
+    {
+      "rank": 92,
+      "filename": "segment_0122.wav",
+      "quality_score": 82.21,
+      "duration": 11.69
+    },
+    {
+      "rank": 93,
+      "filename": "segment_0040.wav",
+      "quality_score": 82.0,
+      "duration": 0.73
+    },
+    {
+      "rank": 94,
+      "filename": "segment_0061.wav",
+      "quality_score": 81.9,
+      "duration": 1.3
+    },
+    {
+      "rank": 95,
+      "filename": "segment_0084.wav",
+      "quality_score": 81.82,
+      "duration": 0.72
+    },
+    {
+      "rank": 96,
+      "filename": "segment_0158.wav",
+      "quality_score": 81.72,
+      "duration": 15.41
+    },
+    {
+      "rank": 97,
+      "filename": "segment_0105.wav",
+      "quality_score": 81.39,
+      "duration": 11.2
+    },
+    {
+      "rank": 98,
+      "filename": "segment_0068.wav",
+      "quality_score": 81.31,
+      "duration": 0.87
+    },
+    {
+      "rank": 99,
+      "filename": "segment_0125.wav",
+      "quality_score": 81.26,
+      "duration": 11.9
+    },
+    {
+      "rank": 100,
+      "filename": "segment_0050.wav",
+      "quality_score": 81.08,
+      "duration": 46.12
+    },
+    {
+      "rank": 101,
+      "filename": "segment_0146.wav",
+      "quality_score": 80.96,
+      "duration": 27.35
+    },
+    {
+      "rank": 102,
+      "filename": "segment_0039.wav",
+      "quality_score": 80.82,
+      "duration": 2.86
+    },
+    {
+      "rank": 103,
+      "filename": "segment_0148.wav",
+      "quality_score": 80.43,
+      "duration": 17.91
+    },
+    {
+      "rank": 104,
+      "filename": "segment_0043.wav",
+      "quality_score": 80.27,
+      "duration": 0.99
+    },
+    {
+      "rank": 105,
+      "filename": "segment_0130.wav",
+      "quality_score": 80.0,
+      "duration": 9.65
+    },
+    {
+      "rank": 106,
+      "filename": "segment_0137.wav",
+      "quality_score": 79.77,
+      "duration": 11.95
+    },
+    {
+      "rank": 107,
+      "filename": "segment_0014.wav",
+      "quality_score": 79.68,
+      "duration": 8.36
+    },
+    {
+      "rank": 108,
+      "filename": "segment_0153.wav",
+      "quality_score": 79.65,
+      "duration": 2.32
+    },
+    {
+      "rank": 109,
+      "filename": "segment_0027.wav",
+      "quality_score": 79.48,
+      "duration": 5.33
+    },
+    {
+      "rank": 110,
+      "filename": "segment_0118.wav",
+      "quality_score": 79.37,
+      "duration": 0.63
+    },
+    {
+      "rank": 111,
+      "filename": "segment_0024.wav",
+      "quality_score": 79.26,
+      "duration": 6.44
+    },
+    {
+      "rank": 112,
+      "filename": "segment_0108.wav",
+      "quality_score": 79.2,
+      "duration": 35.31
+    },
+    {
+      "rank": 113,
+      "filename": "segment_0080.wav",
+      "quality_score": 78.9,
+      "duration": 7.65
+    },
+    {
+      "rank": 114,
+      "filename": "segment_0155.wav",
+      "quality_score": 78.79,
+      "duration": 2.1
+    },
+    {
+      "rank": 115,
+      "filename": "segment_0082.wav",
+      "quality_score": 78.63,
+      "duration": 2.63
+    },
+    {
+      "rank": 116,
+      "filename": "segment_0095.wav",
+      "quality_score": 78.61,
+      "duration": 5.41
+    },
+    {
+      "rank": 117,
+      "filename": "segment_0114.wav",
+      "quality_score": 78.52,
+      "duration": 9.92
+    },
+    {
+      "rank": 118,
+      "filename": "segment_0012.wav",
+      "quality_score": 78.49,
+      "duration": 8.26
+    },
+    {
+      "rank": 119,
+      "filename": "segment_0081.wav",
+      "quality_score": 78.49,
+      "duration": 5.55
+    },
+    {
+      "rank": 120,
+      "filename": "segment_0116.wav",
+      "quality_score": 78.37,
+      "duration": 7.18
+    },
+    {
+      "rank": 121,
+      "filename": "segment_0135.wav",
+      "quality_score": 78.3,
+      "duration": 45.99
+    },
+    {
+      "rank": 122,
+      "filename": "segment_0073.wav",
+      "quality_score": 78.21,
+      "duration": 3.0
+    },
+    {
+      "rank": 123,
+      "filename": "segment_0100.wav",
+      "quality_score": 77.93,
+      "duration": 3.1
+    },
+    {
+      "rank": 124,
+      "filename": "segment_0115.wav",
+      "quality_score": 77.89,
+      "duration": 1.01
+    },
+    {
+      "rank": 125,
+      "filename": "segment_0154.wav",
+      "quality_score": 77.89,
+      "duration": 4.78
+    },
+    {
+      "rank": 126,
+      "filename": "segment_0085.wav",
+      "quality_score": 77.89,
+      "duration": 1.53
+    },
+    {
+      "rank": 127,
+      "filename": "segment_0070.wav",
+      "quality_score": 77.46,
+      "duration": 11.15
+    },
+    {
+      "rank": 128,
+      "filename": "segment_0022.wav",
+      "quality_score": 77.17,
+      "duration": 4.95
+    },
+    {
+      "rank": 129,
+      "filename": "segment_0037.wav",
+      "quality_score": 77.02,
+      "duration": 4.39
+    },
+    {
+      "rank": 130,
+      "filename": "segment_0083.wav",
+      "quality_score": 76.76,
+      "duration": 7.26
+    },
+    {
+      "rank": 131,
+      "filename": "segment_0052.wav",
+      "quality_score": 76.51,
+      "duration": 41.49
+    },
+    {
+      "rank": 132,
+      "filename": "segment_0063.wav",
+      "quality_score": 76.5,
+      "duration": 1.33
+    },
+    {
+      "rank": 133,
+      "filename": "segment_0029.wav",
+      "quality_score": 76.25,
+      "duration": 4.81
+    },
+    {
+      "rank": 134,
+      "filename": "segment_0157.wav",
+      "quality_score": 76.12,
+      "duration": 5.29
+    },
+    {
+      "rank": 135,
+      "filename": "segment_0020.wav",
+      "quality_score": 76.05,
+      "duration": 3.45
+    },
+    {
+      "rank": 136,
+      "filename": "segment_0140.wav",
+      "quality_score": 76.03,
+      "duration": 5.39
+    },
+    {
+      "rank": 137,
+      "filename": "segment_0144.wav",
+      "quality_score": 75.28,
+      "duration": 8.68
+    },
+    {
+      "rank": 138,
+      "filename": "segment_0104.wav",
+      "quality_score": 75.11,
+      "duration": 2.98
+    },
+    {
+      "rank": 139,
+      "filename": "segment_0139.wav",
+      "quality_score": 74.76,
+      "duration": 5.46
+    },
+    {
+      "rank": 140,
+      "filename": "segment_0098.wav",
+      "quality_score": 74.74,
+      "duration": 1.66
+    },
+    {
+      "rank": 141,
+      "filename": "segment_0106.wav",
+      "quality_score": 74.71,
+      "duration": 5.81
+    },
+    {
+      "rank": 142,
+      "filename": "segment_0053.wav",
+      "quality_score": 74.56,
+      "duration": 1.87
+    },
+    {
+      "rank": 143,
+      "filename": "segment_0128.wav",
+      "quality_score": 74.34,
+      "duration": 55.82
+    },
+    {
+      "rank": 144,
+      "filename": "segment_0055.wav",
+      "quality_score": 74.24,
+      "duration": 5.18
+    },
+    {
+      "rank": 145,
+      "filename": "segment_0150.wav",
+      "quality_score": 74.07,
+      "duration": 0.92
+    },
+    {
+      "rank": 146,
+      "filename": "segment_0136.wav",
+      "quality_score": 74.05,
+      "duration": 6.45
+    },
+    {
+      "rank": 147,
+      "filename": "segment_0086.wav",
+      "quality_score": 73.65,
+      "duration": 2.02
+    },
+    {
+      "rank": 148,
+      "filename": "segment_0120.wav",
+      "quality_score": 73.38,
+      "duration": 49.3
+    },
+    {
+      "rank": 149,
+      "filename": "segment_0145.wav",
+      "quality_score": 73.29,
+      "duration": 4.81
+    },
+    {
+      "rank": 150,
+      "filename": "segment_0038.wav",
+      "quality_score": 72.95,
+      "duration": 0.9
+    },
+    {
+      "rank": 151,
+      "filename": "segment_0079.wav",
+      "quality_score": 72.43,
+      "duration": 1.2
+    },
+    {
+      "rank": 152,
+      "filename": "segment_0147.wav",
+      "quality_score": 71.54,
+      "duration": 3.12
+    },
+    {
+      "rank": 153,
+      "filename": "segment_0102.wav",
+      "quality_score": 71.29,
+      "duration": 1.64
+    },
+    {
+      "rank": 154,
+      "filename": "segment_0103.wav",
+      "quality_score": 71.12,
+      "duration": 1.83
+    },
+    {
+      "rank": 155,
+      "filename": "segment_0097.wav",
+      "quality_score": 67.66,
+      "duration": 3.01
+    },
+    {
+      "rank": 156,
+      "filename": "segment_0048.wav",
+      "quality_score": 65.12,
+      "duration": 3.12
+    },
+    {
+      "rank": 157,
+      "filename": "segment_0127.wav",
+      "quality_score": 64.78,
+      "duration": 1.53
+    },
+    {
+      "rank": 158,
+      "filename": "segment_0093.wav",
+      "quality_score": 58.76,
+      "duration": 0.63
+    }
+  ]
+}
